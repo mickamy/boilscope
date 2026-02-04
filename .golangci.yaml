@@ -16,6 +16,9 @@ linters:
     - gochecknoinits   # Disable init function checks
     - nlreturn         # Disable naked return checks
     - wsl              # Disable whitespace checks
+    - depguard         # Disable import allow-listing (not needed for this library)
+    - godot            # Disable comment period requirement
+    - paralleltest     # Disable parallel test requirement (tests use shared Logger)
 
 issues:
   max-issues-per-linter: 0
